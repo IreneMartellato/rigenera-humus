@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rigenera Humus | Humus di Lombrico Biologico – Vedelago (TV)</title>
+<meta name="description" content="Rigenera Humus produce humus di lombrico (vermicompost) 100% biologico a Vedelago, Treviso. Ammendante naturale per agricoltura, vigneti e apicoltura. Sfuso, big bag 500kg e 1000kg, consegna in tutta Italia.">
+<meta name="keywords" content="humus di lombrico, vermicompost, concime biologico, ammendante organico, fertilizzante naturale, agricoltura biologica, humus per vigneto, lombrichi californiani, economia circolare, Vedelago Treviso">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --verde-scuro:#3D6B22;
+    --verde-foglia:#5C8A3C;
+    --terracotta:#8B4C2A;
+    --marrone:#5C2E0E;
+    --crema:#F5EDD8;
+    --font-display:'Fraunces', serif;
+    --font-body:'Manrope', sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:var(--font-body);
+    background:var(--crema);
+    color:var(--marrone);
+    line-height:1.6;
+  }
+  img{max-width:100%;display:block;}
+  a{text-decoration:none;color:inherit;}
+  .container{max-width:1180px;margin:0 auto;padding:0 24px;}
+
+  /* Placeholder immagini */
+  .img-placeholder{
+    background:repeating-linear-gradient(45deg, #e4d9bd, #e4d9bd 12px, #ded2b2 12px, #ded2b2 24px);
+    border:2px dashed var(--terracotta);
+    display:flex;align-items:center;justify-content:center;
+    color:var(--terracotta);
+    font-family:var(--font-body);
+    font-size:0.85rem;
+    font-weight:600;
+    text-align:center;
+    padding:16px;
+  }
+
+  /* HEADER */
+  header{
+    position:sticky;top:0;z-index:100;
+    background:var(--crema);
+    border-bottom:1px solid rgba(92,46,14,0.15);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:16px 24px;
+  }
+  .logo{
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:1.4rem;
+    color:var(--verde-scuro);
+    letter-spacing:0.5px;
+  }
+  .logo span{color:var(--terracotta);}
+  .nav-links{display:flex;gap:32px;list-style:none;}
+  .nav-links a{
+    font-weight:600;font-size:0.95rem;
+    color:var(--marrone);
+    transition:color .2s;
+  }
+  .nav-links a:hover{color:var(--terracotta);}
+  .nav-cta{
+    background:var(--terracotta);
+    color:var(--crema);
+    padding:10px 22px;
+    border-radius:100px;
+    font-weight:700;
+    font-size:0.9rem;
+    white-space:nowrap;
+  }
+  .nav-cta:hover{background:var(--marrone);}
+  .menu-toggle{display:none;background:none;border:none;font-size:1.6rem;color:var(--verde-scuro);cursor:pointer;}
+
+  /* HERO */
+  .hero{
+    position:relative;
+    display:grid;
+    grid-template-columns:1.1fr 0.9fr;
+    align-items:center;
+    gap:48px;
+    padding:80px 24px 100px;
+    max-width:1180px;
+    margin:0 auto;
+  }
+  .hero-eyebrow{
+    display:inline-block;
+    background:var(--verde-foglia);
+    color:var(--crema);
+    padding:6px 16px;
+    border-radius:100px;
+    font-size:0.8rem;
+    font-weight:700;
+    letter-spacing:0.5px;
+    text-transform:uppercase;
+    margin-bottom:20px;
+  }
+  .hero h1{
+    font-family:var(--font-display);
+    font-size:clamp(2.2rem, 4.5vw, 3.4rem);
+    line-height:1.08;
+    color:var(--verde-scuro);
+    font-weight:700;
+    margin-bottom:20px;
+  }
+  .hero h1 em{
+    font-style:italic;
+    color:var(--terracotta);
+  }
+  .hero p{
+    font-size:1.1rem;
+    color:var(--marrone);
+    max-width:520px;
+    margin-bottom:32px;
+  }
+  .hero-actions{display:flex;gap:16px;flex-wrap:wrap;}
+  .btn-primary{
+    background:var(--verde-scuro);
+    color:var(--crema);
+    padding:14px 30px;
+    border-radius:100px;
+    font-weight:700;
+    font-size:1rem;
+    display:inline-block;
+    transition:background .2s, transform .2s;
+  }
+  .btn-primary:hover{background:var(--terracotta);transform:translateY(-2px);}
+  .btn-secondary{
+    border:2px solid var(--verde-scuro);
+    color:var(--verde-scuro);
+    padding:12px 28px;
+    border-radius:100px;
+    font-weight:700;
+    font-size:1rem;
+    display:inline-block;
+    transition:all .2s;
+  }
+  .btn-secondary:hover{background:var(--verde-scuro);color:var(--crema);}
+  .hero-image{
+    width:100%;
+    aspect-ratio:4/5;
+    border-radius:16px;
+    overflow:hidden;
+  }
+
+  /* SECTION GENERIC */
+  section{padding:90px 0;}
+  .section-alt{background:#EFE5C7;}
+  .eyebrow{
+    color:var(--terracotta);
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:1.5px;
+    font-size:0.85rem;
+    margin-bottom:12px;
+    display:block;
+  }
+  h2{
+    font-family:var(--font-display);
+    font-size:clamp(1.8rem, 3.2vw, 2.6rem);
+    color:var(--verde-scuro);
+    font-weight:700;
+    margin-bottom:20px;
+    line-height:1.15;
+  }
+  .section-intro{
+    max-width:640px;
+    margin-bottom:56px;
+  }
+  .section-intro p{font-size:1.05rem;}
+
+  /* CHI SIAMO */
+  .chisiamo-grid{
+    display:grid;
+    grid-template-columns:0.9fr 1.1fr;
+    gap:56px;
+    align-items:center;
+  }
+  .chisiamo-img{
+    aspect-ratio:1/1;
+    border-radius:16px;
+    overflow:hidden;
+  }
+  .chisiamo-text p{margin-bottom:18px;font-size:1.02rem;}
+  .chisiamo-text strong{color:var(--verde-scuro);}
+
+  /* PERCHE SCEGLIERE - cards */
+  .cards-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:28px;
+  }
+  .card{
+    background:var(--crema);
+    border:1px solid rgba(92,46,14,0.15);
+    border-radius:14px;
+    padding:32px 28px;
+    transition:transform .2s, box-shadow .2s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(61,107,34,0.12);}
+  .card-number{
+    font-family:var(--font-display);
+    font-size:2.2rem;
+    color:var(--verde-foglia);
+    font-weight:700;
+    margin-bottom:12px;
+    opacity:0.5;
+  }
+  .card h3{
+    font-family:var(--font-display);
+    font-size:1.25rem;
+    color:var(--verde-scuro);
+    margin-bottom:10px;
+  }
+  .card p{font-size:0.98rem;}
+
+  /* PRODOTTI */
+  .products-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:28px;
+  }
+  .product-card{
+    background:var(--crema);
+    border-radius:16px;
+    overflow:hidden;
+    border:1px solid rgba(92,46,14,0.15);
+  }
+  .product-img{aspect-ratio:4/3;}
+  .product-body{padding:24px;}
+  .product-body h3{
+    font-family:var(--font-display);
+    color:var(--verde-scuro);
+    font-size:1.2rem;
+    margin-bottom:10px;
+  }
+  .product-body p{font-size:0.96rem;}
+
+  /* PROCESSO */
+  .process-steps{
+    display:flex;
+    flex-direction:column;
+    gap:0;
+  }
+  .process-step{
+    display:grid;
+    grid-template-columns:80px 1fr;
+    gap:24px;
+    padding:28px 0;
+    border-bottom:1px solid rgba(92,46,14,0.15);
+  }
+  .process-step:last-child{border-bottom:none;}
+  .process-step-num{
+    font-family:var(--font-display);
+    font-size:2rem;
+    color:var(--terracotta);
+    font-weight:700;
+  }
+  .process-step h3{
+    font-family:var(--font-display);
+    color:var(--verde-scuro);
+    font-size:1.15rem;
+    margin-bottom:8px;
+  }
+  .process-step p{font-size:0.98rem;}
+  .process-detail{
+    display:inline-block;
+    background:var(--verde-foglia);
+    color:var(--crema);
+    font-size:0.78rem;
+    font-weight:700;
+    padding:3px 12px;
+    border-radius:100px;
+    margin-right:8px;
+    margin-bottom:8px;
+  }
+
+  /* FORMATI / VENDITA */
+  .formati-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:24px;
+  }
+  .formato-card{
+    background:var(--verde-scuro);
+    color:var(--crema);
+    border-radius:16px;
+    padding:36px 28px;
+    text-align:center;
+  }
+  .formato-card.alt{background:var(--terracotta);}
+  .formato-card.alt2{background:var(--marrone);}
+  .formato-img{
+    aspect-ratio:1/1;
+    border-radius:12px;
+    margin-bottom:20px;
+    background:rgba(245,237,216,0.15);
+    border-color:rgba(245,237,216,0.5);
+    color:var(--crema);
+  }
+  .formato-card h3{
+    font-family:var(--font-display);
+    font-size:1.3rem;
+    margin-bottom:8px;
+  }
+  .formato-card p{font-size:0.95rem;opacity:0.92;}
+
+  /* CTA BAND */
+  .cta-band{
+    background:var(--verde-scuro);
+    color:var(--crema);
+    padding:70px 0;
+    text-align:center;
+  }
+  .cta-band h2{color:var(--crema);}
+  .cta-band p{
+    max-width:560px;
+    margin:0 auto 32px;
+    font-size:1.08rem;
+    opacity:0.92;
+  }
+  .cta-band .btn-primary{background:var(--terracotta);}
+  .cta-band .btn-primary:hover{background:var(--crema);color:var(--verde-scuro);}
+
+  /* CONTATTI */
+  .contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:56px;
+    align-items:start;
+  }
+  .contact-info h2{margin-bottom:24px;}
+  .contact-item{
+    display:flex;
+    gap:16px;
+    margin-bottom:22px;
+    align-items:flex-start;
+  }
+  .contact-icon{
+    width:44px;height:44px;
+    border-radius:50%;
+    background:var(--verde-foglia);
+    color:var(--crema);
+    display:flex;align-items:center;justify-content:center;
+    font-weight:700;
+    flex-shrink:0;
+  }
+  .contact-item h4{color:var(--verde-scuro);font-size:1rem;margin-bottom:4px;}
+  .contact-item p, .contact-item a{font-size:0.96rem;}
+  .contact-form{
+    background:var(--crema);
+    border:1px solid rgba(92,46,14,0.15);
+    border-radius:16px;
+    padding:32px;
+  }
+  .form-group{margin-bottom:18px;}
+  .form-group label{
+    display:block;
+    font-weight:700;
+    font-size:0.9rem;
+    color:var(--verde-scuro);
+    margin-bottom:6px;
+  }
+  .form-group input, .form-group textarea, .form-group select{
+    width:100%;
+    padding:12px 14px;
+    border:1px solid rgba(92,46,14,0.25);
+    border-radius:8px;
+    font-family:var(--font-body);
+    font-size:0.96rem;
+    background:#fff;
+    color:var(--marrone);
+  }
+  .form-group textarea{resize:vertical;min-height:100px;}
+  .form-submit{
+    width:100%;
+    background:var(--terracotta);
+    color:var(--crema);
+    border:none;
+    padding:14px;
+    border-radius:100px;
+    font-weight:700;
+    font-size:1rem;
+    cursor:pointer;
+    transition:background .2s;
+  }
+  .form-submit:hover{background:var(--verde-scuro);}
+
+  /* FOOTER */
+  footer{
+    background:var(--marrone);
+    color:var(--crema);
+    padding:48px 0 24px;
+  }
+  .footer-grid{
+    display:grid;
+    grid-template-columns:1.4fr 1fr 1fr;
+    gap:40px;
+    margin-bottom:32px;
+  }
+  .footer-logo{
+    font-family:var(--font-display);
+    font-size:1.3rem;
+    font-weight:700;
+    margin-bottom:12px;
+  }
+  .footer-logo span{color:var(--verde-foglia);}
+  footer p{font-size:0.9rem;opacity:0.85;max-width:320px;}
+  .footer-col h4{
+    font-size:0.9rem;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    margin-bottom:16px;
+    color:var(--verde-foglia);
+  }
+  .footer-col ul{list-style:none;}
+  .footer-col li{margin-bottom:10px;font-size:0.92rem;opacity:0.9;}
+  .footer-bottom{
+    border-top:1px solid rgba(245,237,216,0.15);
+    padding-top:20px;
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:12px;
+    font-size:0.82rem;
+    opacity:0.7;
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 900px){
+    .nav-links{display:none;}
+    .menu-toggle{display:block;}
+    .hero{grid-template-columns:1fr;padding-top:48px;}
+    .hero-image{order:-1;aspect-ratio:16/10;}
+    .chisiamo-grid{grid-template-columns:1fr;}
+    .cards-grid{grid-template-columns:1fr;}
+    .products-grid{grid-template-columns:1fr;}
+    .formati-grid{grid-template-columns:1fr;}
+    .contact-grid{grid-template-columns:1fr;}
+    .process-step{grid-template-columns:56px 1fr;}
+    .footer-grid{grid-template-columns:1fr;}
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{transition:none !important;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav container">
+    <a href="#top" class="logo">Rigenera <span>Humus</span></a>
+    <ul class="nav-links">
+      <li><a href="#chi-siamo">Chi siamo</a></li>
+      <li><a href="#prodotti">Prodotti</a></li>
+      <li><a href="#processo">Il processo</a></li>
+      <li><a href="#formati">Formati e vendita</a></li>
+      <li><a href="#contatti">Contatti</a></li>
+    </ul>
+    <a href="#contatti" class="nav-cta">Richiedi un preventivo</a>
+    <button class="menu-toggle" aria-label="Apri menu">☰</button>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-content">
+    <span class="hero-eyebrow">Humus di lombrico 100% biologico</span>
+    <h1>Rigenera il tuo terreno con l'<em>oro nero</em> della lombricoltura</h1>
+    <p>Produciamo humus di lombrico (vermicompost) puro, senza additivi chimici, per agricoltori, viticoltori e apicoltori che vogliono terreni più vivi e colture più forti. Direttamente da Vedelago (Treviso) a tutta Italia.</p>
+    <div class="hero-actions">
+      <a href="#contatti" class="btn-primary">Richiedi un preventivo</a>
+      <a href="#prodotti" class="btn-secondary">Scopri i prodotti</a>
+    </div>
+  </div>
+  <div class="hero-image img-placeholder">
+    [IMMAGINE: hero-humus-campo.jpg]<br>Foto humus / campo trattato
+  </div>
+</section>
+
+<section id="chi-siamo">
+  <div class="container">
+    <div class="chisiamo-grid">
+      <div class="chisiamo-img img-placeholder">
+        [IMMAGINE: roberto-tonellato-allevamento.jpg]<br>Foto Roberto / allevamento lombrichi
+      </div>
+      <div class="chisiamo-text">
+        <span class="eyebrow">Chi siamo</span>
+        <h2>Rigenera Hummus: passione per l'agricoltura sostenibile</h2>
+        <p>Siamo una piccola e giovane realtà specializzata nella produzione di <strong>humus di lombrico di altissima qualità</strong>, la soluzione biologica definitiva per rigenerare il suolo e nutrire le piante in modo naturale.</p>
+        <p>Il nostro allevamento nasce a <strong>Vedelago, in provincia di Treviso</strong>, dalla passione per l'agricoltura sostenibile e l'economia circolare. Trasformiamo quello che per molti è uno scarto da gestire — il letame bovino ed equino — in un vero e proprio "oro nero" per la terra, grazie al lavoro instancabile dei nostri lombrichi rossi californiani.</p>
+        <p>Il nostro obiettivo è restituire vitalità ai terreni impoveriti dai fertilizzanti chimici. Aiutiamo <strong>agricoltori, viticoltori, apicoltori, vivaisti e aziende biologiche</strong> a migliorare la produttività delle colture in modo 100% ecologico, sicuro e sostenibile.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-intro">
+      <span class="eyebrow">I nostri valori</span>
+      <h2>Perché scegliere il nostro humus di lombrico</h2>
+      <p>Un concime biologico che nasce da una filiera controllata e trasparente, pensata per chi lavora la terra ogni giorno.</p>
+    </div>
+    <div class="cards-grid">
+      <div class="card">
+        <div class="card-number">01</div>
+        <h3>Filiera controllata</h3>
+        <p>Alimentiamo i nostri lombrichi solo con letame maturo e selezionato: ogni lotto di vermicompost nasce da materie prime tracciate.</p>
+      </div>
+      <div class="card">
+        <div class="card-number">02</div>
+        <h3>Naturale al 100%</h3>
+        <p>Zero additivi chimici, zero odori sgradevoli: un ammendante organico totalmente sicuro per l'uomo, gli animali e l'ambiente.</p>
+      </div>
+      <div class="card">
+        <div class="card-number">03</div>
+        <h3>Risultati visibili</h3>
+        <p>Piante più forti, radici più sviluppate e maggiore resistenza a malattie e siccità: la differenza si vede nel campo, non solo sulla carta.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="prodotti">
+  <div class="container">
+    <div class="section-intro">
+      <span class="eyebrow">Prodotti e servizi</span>
+      <h2>Vermicompost, lombrichi e consulenza per la lombricoltura</h2>
+      <p>Tre modi per portare la lombricoltura biologica nella tua azienda agricola.</p>
+    </div>
+    <div class="products-grid">
+      <div class="product-card">
+        <div class="product-img img-placeholder">[IMMAGINE: humus-vermicompost-dettaglio.jpg]</div>
+        <div class="product-body">
+          <h3>Produzione di humus (vermicompost)</h3>
+          <p>Ammendante organico puro, ricco di flora batterica, nutrienti immediatamente assimilabili dalle piante ed enzimi che ridonano fertilità e vitalità al terreno stanco.</p>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-img img-placeholder">[IMMAGINE: lombrichi-californiani.jpg]</div>
+        <div class="product-body">
+          <h3>Vendita di lombrichi da allevamento</h3>
+          <p>Lombrichi rossi californiani selezionati per chi desidera avviare il proprio impianto di compostaggio domestico o aziendale.</p>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-img img-placeholder">[IMMAGINE: consulenza-lombricoltura.jpg]</div>
+        <div class="product-body">
+          <h3>Consulenza e progettazione</h3>
+          <p>Supporto tecnico per aziende agricole che vogliono integrare la lombricoltura biologica nel proprio ciclo produttivo.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt" id="processo">
+  <div class="container">
+    <div class="section-intro">
+      <span class="eyebrow">Come nasce il nostro humus</span>
+      <h2>Il processo di produzione del vermicompost, passo dopo passo</h2>
+      <p>Un ciclo di economia circolare che trasforma la materia organica in un fertilizzante naturale d'eccezione, dalla lettiera al prodotto finito pronto per la vendita.</p>
+    </div>
+    <div class="process-steps">
+      <div class="process-step">
+        <div class="process-step-num">01</div>
+        <div>
+          <h3>Selezione e preparazione della lettiera</h3>
+          <p>Il processo inizia con la scelta del nutrimento per i lombrichi: matrici organiche selezionate, principalmente letame bovino, equino o ovino. Per il compostaggio domestico si possono utilizzare anche altre matrici organiche.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="process-step-num">02</div>
+        <div>
+          <h3>Introduzione dei lombrichi e digestione</h3>
+          <p>Il nutrimento viene distribuito sui letti di allevamento a strati sottili (5-10 cm alla volta). I lombrichi ingeriscono la materia organica degradata dai microrganismi e la trasformano in humus attraverso la loro digestione naturale.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="process-step-num">03</div>
+        <div>
+          <h3>Mantenimento dei parametri ottimali</h3>
+          <p><span class="process-detail">Umidità 70-80%</span><span class="process-detail">Temperatura 15-25°C</span><span class="process-detail">Aerazione costante</span></p>
+          <p>Un monitoraggio costante garantisce il benessere dei lombrichi e la qualità dell'humus, evitando marciumi e processi anaerobici.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="process-step-num">04</div>
+        <div>
+          <h3>Raccolta</h3>
+          <p>Dopo 6-12 mesi lo strato di humus raggiunge l'altezza desiderata. Del cibo fresco viene posizionato su un lato della lettiera: attirati dal nuovo nutrimento, i lombrichi si spostano in pochi giorni, lasciando lo strato di humus pronto per essere prelevato.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="process-step-num">05</div>
+        <div>
+          <h3>Maturazione, vagliatura e confezionamento</h3>
+          <p>L'humus estratto riposa all'ombra per stabilizzarsi e raggiungere il giusto grado di umidità commerciale, poi viene vagliato per eliminare residui grossolani, ottenendo una consistenza soffice e omogenea, pronta per l'utilizzo in campo.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="formati">
+  <div class="container">
+    <div class="section-intro">
+      <span class="eyebrow">Formati e vendita</span>
+      <h2>Humus biologico su misura per la tua azienda</h2>
+      <p>Dal piccolo vigneto alla grande azienda agricola: consegniamo in tutta Italia nel formato più adatto a te.</p>
+    </div>
+    <div class="formati-grid">
+      <div class="formato-card">
+        <div class="formato-img img-placeholder">[IMMAGINE: humus-sfuso.jpg]</div>
+        <h3>Sfuso</h3>
+        <p>Ideale per grandi quantitativi e distribuzione diretta in campo o vigneto.</p>
+      </div>
+      <div class="formato-card alt">
+        <div class="formato-img img-placeholder">[IMMAGINE: bigbag-500kg.jpg]</div>
+        <h3>Big bag 500 kg</h3>
+        <p>Perfetto per aziende agricole di medie dimensioni, facile da movimentare e stoccare.</p>
+      </div>
+      <div class="formato-card alt2">
+        <div class="formato-img img-placeholder">[IMMAGINE: bigbag-1000kg.jpg]</div>
+        <h3>Big bag 1000 kg</h3>
+        <p>La soluzione per chi ha bisogno di grandi volumi di ammendante biologico, con consegna programmata.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-band">
+  <div class="container">
+    <h2>Rigenera il tuo terreno oggi</h2>
+    <p>Raccontaci la tua coltura e le tue esigenze: ti proponiamo il formato di humus di lombrico più adatto, con consegna in tutta Italia.</p>
+    <a href="#contatti" class="btn-primary">Contattaci ora</a>
+  </div>
+</div>
+
+<section id="contatti">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <span class="eyebrow">Contatti</span>
+        <h2>Parliamo del tuo terreno</h2>
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <h4>Indirizzo</h4>
+            <p>Via General Giardino, 13 – Vedelago (TV)</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <h4>Telefono</h4>
+            <a href="tel:+390000000000">349 080 5938</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <h4>Email</h4>
+            <a href="mailto:info@rigenerahumus.it">info@rigenerahumus.it</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🧾</div>
+          <div>
+            <h4>Ragione sociale</h4>
+            <p>RIGENERA HUMUS di Tonellato Roberto — P.IVA 05553610287</p>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form">
+        <div class="form-group">
+          <label for="nome">Nome e cognome</label>
+          <input type="text" id="nome" name="nome" placeholder="Il tuo nome">
+        </div>
+        <div class="form-group">
+          <label for="azienda">Azienda (facoltativo)</label>
+          <input type="text" id="azienda" name="azienda" placeholder="Nome azienda agricola">
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="tua@email.it">
+        </div>
+        <div class="form-group">
+          <label for="formato">Formato di interesse</label>
+          <select id="formato" name="formato">
+            <option>Sfuso</option>
+            <option>Big bag 500 kg</option>
+            <option>Big bag 1000 kg</option>
+            <option>Non so ancora</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="messaggio">Messaggio</label>
+          <textarea id="messaggio" name="messaggio" placeholder="Raccontaci il tuo terreno o la tua coltura..."></textarea>
+        </div>
+        <button type="submit" class="form-submit">Invia richiesta</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">Rigenera <span>Humus</span></div>
+        <p>Humus di lombrico biologico prodotto a Vedelago (TV) per agricoltori, viticoltori e apicoltori che credono in un'agricoltura più naturale.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Naviga</h4>
+        <ul>
+          <li><a href="#chi-siamo">Chi siamo</a></li>
+          <li><a href="#prodotti">Prodotti</a></li>
+          <li><a href="#processo">Il processo</a></li>
+          <li><a href="#formati">Formati e vendita</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contatti</h4>
+        <ul>
+          <li>Via General Giardino, 13 – Vedelago (TV)</li>
+          <li>349 080 5938</li>
+          <li>info@rigenerahumus.it</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 RIGENERA HUMUS di Tonellato Roberto — P.IVA 05553610287</span>
+      <span>Sito realizzato da Irene</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
